@@ -1,0 +1,101 @@
+med_id,med_name,stock_level,supplier_name,dispensed_to_visit_id,last_updated
+1,Paracetamol,226,Johnson and Sons,8,4/14/2025 9:36
+2,Amoxicillin,128,Howard LLC,96,4/13/2025 15:01
+3,Insulin,213,Cohen-Burke,84,4/14/2025 10:04
+4,Amoxicillin,290,"Watkins, Turner and Aguilar",27,4/13/2025 14:03
+5,Amoxicillin,473,Knapp-Gallagher,80,4/14/2025 10:39
+6,Insulin,128,Griffith-Hale,24,4/14/2025 12:03
+7,Metformin,184,"Hudson, Booth and Clark",67,4/13/2025 17:48
+8,Metformin,428,"Wells, Harrison and Flores",32,4/14/2025 6:19
+9,Insulin,419,Alexander-Gonzalez,85,4/14/2025 0:46
+10,Amoxicillin,53,Lee PLC,2,4/14/2025 11:20
+11,Metformin,296,"Stone, Johnson and Moore",84,4/13/2025 21:59
+12,Insulin,97,"Terry, Mccoy and Richards",22,4/13/2025 21:52
+13,Paracetamol,441,"Ibarra, Santiago and Flores",11,4/14/2025 12:13
+14,Insulin,36,Bailey Inc,42,4/13/2025 23:39
+15,Paracetamol,482,"Carter, Thomas and Hanson",34,4/13/2025 15:12
+16,Insulin,120,Kirk Group,70,4/13/2025 22:31
+17,Paracetamol,369,"Hill, Baker and Harmon",60,4/13/2025 23:19
+18,Insulin,108,Morrison-Zuniga,33,4/14/2025 6:42
+19,Metformin,232,Davis-Kline,90,4/13/2025 18:32
+20,Amoxicillin,332,Bush LLC,30,4/14/2025 10:29
+21,Paracetamol,69,Yates-Maxwell,59,4/14/2025 5:57
+22,Amoxicillin,402,"Smith, Wells and Acevedo",52,4/14/2025 6:15
+23,Metformin,439,"Dominguez, Harris and Ashley",96,4/14/2025 0:28
+24,Paracetamol,488,"King, Harrison and Jones",49,4/14/2025 12:44
+25,Insulin,147,"Brown, Liu and Johnson",80,4/13/2025 16:11
+26,Paracetamol,392,Young-Osborne,3,4/13/2025 21:53
+27,Insulin,260,Carey-Cox,10,4/14/2025 7:39
+28,Insulin,417,Stevenson Inc,57,4/13/2025 23:11
+29,Metformin,91,Davis Inc,37,4/13/2025 21:49
+30,Insulin,10,Sanchez and Sons,75,4/13/2025 17:48
+31,Insulin,33,Reyes-Smith,60,4/14/2025 3:41
+32,Metformin,9,Gomez Group,64,4/14/2025 12:46
+33,Ibuprofen,137,Patterson and Sons,67,4/14/2025 9:33
+34,Insulin,169,Reynolds-Sanchez,41,4/14/2025 2:53
+35,Amoxicillin,16,Hampton LLC,29,4/14/2025 0:56
+36,Ibuprofen,142,"Lin, Garcia and Clayton",57,4/14/2025 1:37
+37,Amoxicillin,264,"Rogers, Sanchez and Macdonald",71,4/13/2025 17:27
+38,Paracetamol,457,"Martinez, Todd and Hoffman",36,4/13/2025 20:33
+39,Insulin,264,Luna-Stone,48,4/13/2025 18:34
+40,Paracetamol,427,"Nguyen, Cameron and Casey",46,4/14/2025 12:59
+41,Paracetamol,88,Mcdonald-Frazier,12,4/13/2025 14:51
+42,Insulin,37,"Kline, Austin and Mccann",18,4/14/2025 11:58
+43,Amoxicillin,73,"Johnson, Mcdowell and Hunter",46,4/13/2025 21:12
+44,Paracetamol,394,Olson-Garcia,75,4/14/2025 9:20
+45,Metformin,483,Clayton Ltd,48,4/14/2025 7:00
+46,Paracetamol,419,Davis-Thornton,40,4/14/2025 1:36
+47,Paracetamol,103,"Santos, Goodwin and Hernandez",63,4/13/2025 21:32
+48,Ibuprofen,349,Burgess-Young,23,4/14/2025 12:43
+49,Insulin,34,Roberts-Calhoun,100,4/14/2025 2:28
+50,Amoxicillin,429,Ashley-Thomas,94,4/13/2025 15:50
+51,Paracetamol,147,Chang-Medina,75,4/13/2025 17:09
+52,Insulin,298,"Gardner, Bell and Hamilton",7,4/13/2025 23:10
+53,Metformin,40,"Brennan, Salas and Robinson",52,4/13/2025 22:53
+54,Ibuprofen,125,Hardin Group,67,4/13/2025 18:43
+55,Ibuprofen,75,Rodriguez-Webb,50,4/13/2025 17:58
+56,Amoxicillin,107,"Sellers, Hunt and Bell",10,4/13/2025 20:20
+57,Paracetamol,40,Ayala Inc,12,4/13/2025 21:41
+58,Insulin,77,"Smith, Smith and Whitaker",28,4/14/2025 5:13
+59,Metformin,164,Clark Inc,47,4/14/2025 4:48
+60,Paracetamol,453,"Mendoza, Chavez and Robles",27,4/14/2025 9:57
+61,Ibuprofen,282,Riley Inc,8,4/14/2025 5:10
+62,Insulin,321,Hart-Johnson,80,4/14/2025 11:07
+63,Ibuprofen,5,"Taylor, Conner and Lopez",53,4/14/2025 10:14
+64,Amoxicillin,263,Stone Inc,80,4/14/2025 11:50
+65,Ibuprofen,105,"Howard, Anderson and Taylor",21,4/14/2025 12:22
+66,Paracetamol,479,Vang-Morgan,56,4/13/2025 21:29
+67,Amoxicillin,138,Cordova-Williams,1,4/14/2025 3:06
+68,Ibuprofen,442,"Baker, Rios and Jones",16,4/14/2025 7:20
+69,Insulin,274,Reeves Inc,50,4/13/2025 22:18
+70,Ibuprofen,476,"Howard, Huang and Hanna",32,4/14/2025 4:01
+71,Ibuprofen,410,Hess-Barton,30,4/13/2025 17:25
+72,Paracetamol,76,"Romero, Figueroa and Pierce",36,4/13/2025 21:36
+73,Insulin,44,Nguyen-Acevedo,60,4/14/2025 6:49
+74,Amoxicillin,120,Klein Inc,36,4/13/2025 19:31
+75,Metformin,389,"Cunningham, Oliver and Richards",60,4/14/2025 6:15
+76,Metformin,239,Morales-Montoya,7,4/14/2025 5:07
+77,Amoxicillin,343,"Romero, Mann and Matthews",41,4/14/2025 5:09
+78,Insulin,336,Manning-Lopez,37,4/14/2025 8:04
+79,Paracetamol,204,Wu-Miller,55,4/13/2025 21:18
+80,Amoxicillin,360,Ramirez PLC,66,4/14/2025 1:15
+81,Amoxicillin,134,Hart PLC,89,4/13/2025 14:29
+82,Amoxicillin,24,"Lucero, Mathews and Fletcher",41,4/14/2025 9:35
+83,Metformin,281,Riley Ltd,85,4/13/2025 20:17
+84,Insulin,423,Robbins-Cummings,40,4/14/2025 9:11
+85,Insulin,483,Johnson-Nichols,48,4/13/2025 14:46
+86,Paracetamol,115,"Jackson, Morgan and Estrada",34,4/14/2025 2:17
+87,Insulin,374,"Williams, Hernandez and Henderson",93,4/13/2025 20:17
+88,Ibuprofen,495,Davis-Estrada,75,4/13/2025 13:50
+89,Ibuprofen,175,Ramirez and Sons,61,4/14/2025 4:27
+90,Metformin,11,Robinson-Rhodes,55,4/13/2025 19:20
+91,Ibuprofen,364,Smith-Clark,30,4/14/2025 5:54
+92,Paracetamol,422,Smith-Dillon,45,4/13/2025 22:08
+93,Insulin,485,Campbell Inc,98,4/14/2025 6:31
+94,Paracetamol,399,"Chavez, Johnson and Keith",81,4/14/2025 9:17
+95,Metformin,325,"Campbell, Lopez and Gonzalez",79,4/14/2025 9:58
+96,Amoxicillin,16,Hull-Murray,36,4/14/2025 13:00
+97,Insulin,35,Brooks-Murphy,42,4/13/2025 15:23
+98,Insulin,477,Kelley LLC,52,4/13/2025 21:31
+99,Insulin,327,Lewis Inc,38,4/14/2025 6:20
+100,Ibuprofen,288,Miller-Turner,48,4/14/2025 4:16
